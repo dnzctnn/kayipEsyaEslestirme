@@ -1,0 +1,20 @@
+SET NAMES utf8mb4;
+USE kayip_esya_db;
+
+CREATE USER 'kayip_esya_kullanici'@'localhost' IDENTIFIED BY 'Odev1234!';
+GRANT SELECT ON kayip_esya_db.olasi_eslesmeler TO 'kayip_esya_kullanici'@'localhost';
+GRANT SELECT ON kayip_esya_db.teslim_edilen_esyalar TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_aranan_esyalar TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_bulunan_esya_ara TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_kayip_esya_ekle TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_olasi_eslesmeler TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_kullanicilar TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_kategoriler TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_konumlar TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_bulunan_esya_ekle TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_kayip_ilan_iptal TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_esya_teslim_et TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_bekleyen_bulunan_esyalar TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_talepler TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_talep_olustur TO 'kayip_esya_kullanici'@'localhost';
+GRANT EXECUTE ON PROCEDURE kayip_esya_db.sp_talep_durum_guncelle TO 'kayip_esya_kullanici'@'localhost';
