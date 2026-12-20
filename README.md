@@ -316,9 +316,9 @@ Ekran görüntüleri [`docs/ekran-goruntuleri`](docs/ekran-goruntuleri) klasör�
 |---|---|
 | ![Bulunan eşya ekleme](docs/ekran-goruntuleri/bulunan-ekle.png) | ![Arama](docs/ekran-goruntuleri/arama.png) |
 
-| Eşleşme talepleri |
-|---|
-| ![Eşleşme talepleri](docs/ekran-goruntuleri/talepler.png) |
+| Eşleşme talepleri (form) | Eşleşme talepleri (liste) |
+|---|---|
+| ![Eşleşme talepleri form](docs/ekran-goruntuleri/esya-talep1.png) | ![Eşleşme talepleri liste](docs/ekran-goruntuleri/esya-talep2.png) |
 
 ## 14. Yapay zekâ kullanımı
 
